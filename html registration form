@@ -5,17 +5,21 @@
 </head>
 <body>
 <h2>User Registration Form</h2>
-<form action="process.php"method="post">
-Name:<br>
-<input type="text" name="name"><br><br>
-Email:<br>
-<input typ="email" name="email"><br><br>
-Password:<br>
-<input type="password" name="password"><br><br>
-Gender:<br>
-<input type="radio" name="gender" value="Male">Male
-<input type="radio" name="gender" value="Female">Female<br><br>
-<input type="submit" value="Register">
+<form action="process.php" method="post">
+  Name:<br>
+  <input type="text" name="name"><br><br>
+
+  Email:<br>
+  <input type="email" name="email"><br><br>
+
+  Password:<br>
+  <input type="password" name="password"><br><br>
+
+  Gender:<br>
+  <input type="radio" name="gender" value="Male"> Male
+  <input type="radio" name="gender" value="Female"> Female<br><br>
+
+  <input type="submit" value="Register">
 </form>
 </body>
 </html>
